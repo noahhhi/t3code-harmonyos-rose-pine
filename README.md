@@ -38,3 +38,7 @@ This theme follows the [Rosé Pine template](https://github.com/rose-pine/rose-p
 bloom build template.json --output dist --prefix $ --format hex
 ```
 <!-- BLOOM_BUILD_END -->
+
+## License
+
+Independent original contributions by noahhhi are covered by [MITNC-1.0](LICENSE). The Rosé Pine template, palette/tokens, and upstream-derived theme material remain under [Rosé Pine’s original MIT license](LICENSES/Rose-Pine-MIT.txt).
